@@ -1,0 +1,28 @@
+# Core ML
+torch>=2.1.0
+torchvision>=0.16.0
+torchinfo
+
+# Data & augmentation
+albumentations>=1.3.1
+opencv-python
+pillow
+
+# Analysis & viz
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+
+# Notebook
+jupyter
+
+# Section 4: deployment demo
+gradio
+
+# Note: install torch/torchvision separately with the CUDA build matching
+# your GPU driver, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# Check your CUDA version first with: nvidia-smi
